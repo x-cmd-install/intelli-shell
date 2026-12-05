@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: intelli-shell
+  visiblename: intelli-shell
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Like IntelliSense, but for shells
+  maintainers:
+    - lasantosr@github
+  licenses:
+    - Apache-2.0
 - repo: arch
   subrepo: extra
   srcname: intelli-shell
@@ -78,10 +89,10 @@
     - iogamastercode+nixpkgs@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: intelli-shell
   visiblename: intelli-shell
-  version: 3.3.0
+  version: 3.4.1
   origversion: null
   status: outdated
   summary: Like IntelliSense, but for shells
@@ -89,12 +100,12 @@
     - lasantosr@github
   licenses:
     - Apache-2.0
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: intelli-shell
   visiblename: intelli-shell
-  version: 3.4.1
+  version: 3.4.8
   origversion: null
-  status: outdated
+  status: newest
   summary: Like IntelliSense, but for shells
   maintainers:
     - lasantosr@github
