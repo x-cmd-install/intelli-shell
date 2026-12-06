@@ -38,7 +38,7 @@ Total: **23,900** lines of code across **106** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,316 · **Forks**: 23 · **Open issues**: 51 · **Contributors**: 8
+- **Stars**: 1,318 · **Forks**: 23 · **Open issues**: 51 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **23,900** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 2 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-06 | 3 | 5 | 0 | 1 | 0 | 9 |
-| 90d | 2026-09-06 | 3 | 6 | 0 | 1 | 0 | 13 |
-| last180d | 2026-06-08 | 5 | 8 | 0 | 5 | 1 | 20 |
-| 360d | 2025-12-10 | 9 | 16 | 0 | 7 | 3 | 43 |
-| last720d | 2024-12-15 | 26 | 20 | 0 | 34 | 5 | 129 |
+| 30d | 2026-11-06 | 1 | 2 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-07 | 3 | 5 | 0 | 1 | 0 | 9 |
+| 90d | 2026-09-07 | 3 | 6 | 0 | 1 | 0 | 13 |
+| last180d | 2026-06-09 | 5 | 8 | 0 | 5 | 1 | 20 |
+| 360d | 2025-12-11 | 9 | 16 | 0 | 7 | 3 | 43 |
+| last720d | 2024-12-16 | 26 | 20 | 0 | 34 | 5 | 129 |
 
 ## Release assets
 
@@ -68,16 +68,6 @@ Total: **23,900** lines of code across **106** files in the top 5 languages.
 | [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 10.9 MiB | `native/linux/x64/glibc` |
 | [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 11.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/intelli-shell). **7** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `3.4.8` | ✅ latest |
-| Homebrew | `3.4.8` | ✅ latest |
-| Nix unstable | `3.4.8` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for intelli-shell lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `intelli-shell` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +77,4 @@ Install metadata for intelli-shell lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:02:46Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:44:08Z._
