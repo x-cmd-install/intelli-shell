@@ -14,13 +14,13 @@ x install intelli-shell
 
 ## Code insight
 
-Total: **23,900** lines of code across **106** files in the top 5 languages.
+Total: **26,966** lines of code across **115** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 22,366 | 1,282 | 2,664 | 93 |
+| Rust | 25,429 | 1,466 | 2,955 | 102 |
 | Sh | 535 | 125 | 107 | 3 |
-| Toml | 419 | 246 | 46 | 7 |
+| Toml | 422 | 252 | 47 | 7 |
 | PowerShell | 328 | 79 | 58 | 2 |
 | Fish | 124 | 29 | 25 | 1 |
 
@@ -32,8 +32,8 @@ Total: **23,900** lines of code across **106** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.4.8` (2026-11-10)
-- **Last commit**: 2026-11-10
+- **Latest**: `v3.5.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 8
 
 ## Popularity
@@ -42,31 +42,31 @@ Total: **23,900** lines of code across **106** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 21 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 5 · **Commits**: 179
+- **Releases**: 38 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 5 · **Commits**: 181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 1 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-09 | 2 | 5 | 0 | 1 | 0 | 7 |
-| 90d | 2026-09-09 | 3 | 6 | 0 | 1 | 0 | 13 |
-| last180d | 2026-06-11 | 5 | 8 | 0 | 5 | 1 | 20 |
-| 360d | 2025-12-13 | 9 | 16 | 0 | 7 | 3 | 43 |
-| last720d | 2024-12-18 | 26 | 20 | 0 | 34 | 5 | 129 |
+| 30d | 2026-11-09 | 2 | 2 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-10 | 3 | 6 | 0 | 1 | 0 | 9 |
+| 90d | 2026-09-10 | 4 | 7 | 0 | 1 | 0 | 15 |
+| last180d | 2026-06-12 | 6 | 9 | 0 | 5 | 1 | 22 |
+| 360d | 2025-12-14 | 10 | 17 | 0 | 7 | 3 | 45 |
+| last720d | 2024-12-19 | 27 | 21 | 0 | 34 | 5 | 131 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [intelli-shell-aarch64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-aarch64-apple-darwin.tar.gz) | 9.5 MiB | `native/darwin/arm64` |
-| [intelli-shell-aarch64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-aarch64-pc-windows-msvc.zip) | 7.3 MiB | `native/win/arm64` |
-| [intelli-shell-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-aarch64-unknown-linux-gnu.tar.gz) | 11.0 MiB | `native/linux/arm64/glibc` |
-| [intelli-shell-aarch64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-aarch64-unknown-linux-musl.tar.gz) | 10.6 MiB | `native/linux/arm64/musl` |
-| [intelli-shell-x86_64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-apple-darwin.tar.gz) | 9.7 MiB | `native/darwin/x64` |
-| [intelli-shell-x86_64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-pc-windows-msvc.zip) | 7.7 MiB | `native/win/x64` |
-| [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 10.9 MiB | `native/linux/x64/glibc` |
-| [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.4.8/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 11.0 MiB | `native/linux/x64/musl` |
+| [intelli-shell-aarch64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-apple-darwin.tar.gz) | 9.6 MiB | `native/darwin/arm64` |
+| [intelli-shell-aarch64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-pc-windows-msvc.zip) | 7.4 MiB | `native/win/arm64` |
+| [intelli-shell-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-unknown-linux-gnu.tar.gz) | 11.3 MiB | `native/linux/arm64/glibc` |
+| [intelli-shell-aarch64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-unknown-linux-musl.tar.gz) | 10.8 MiB | `native/linux/arm64/musl` |
+| [intelli-shell-x86_64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-apple-darwin.tar.gz) | 9.9 MiB | `native/darwin/x64` |
+| [intelli-shell-x86_64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-pc-windows-msvc.zip) | 7.9 MiB | `native/win/x64` |
+| [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 11.1 MiB | `native/linux/x64/glibc` |
+| [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 11.3 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for intelli-shell lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:29:28Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:40:16Z._
