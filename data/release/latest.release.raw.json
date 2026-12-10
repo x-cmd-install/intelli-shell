@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 10109824,
       "digest": "sha256:6adedde92bf82a8f05c87f1ea717ad960650ae97e2edae74e936c9098df6d366",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-08T19:29:29Z",
       "updated_at": "2026-12-08T19:29:30Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7806992,
       "digest": "sha256:18ac34db6f2040fd326d08ecb7c55b0204b8c743b013b7e740167069275f6a49",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-08T19:26:54Z",
       "updated_at": "2026-12-08T19:26:54Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11364493,
       "digest": "sha256:c385729e765ac639415741d500cc203a279218ba8b2e8947ec29153afb1f1a63",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-08T19:26:48Z",
       "updated_at": "2026-12-08T19:26:49Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10356928,
       "digest": "sha256:93c7b93c10aadd1772b223ff02d8334538aa38d0a4422f0df713cc4764c9e1e7",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-08T19:30:46Z",
       "updated_at": "2026-12-08T19:30:46Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-apple-darwin.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8321279,
       "digest": "sha256:62dfb81f7cc12002f7f248f47ef782d0274e1d24425e640d584ec87a8e60ba36",
-      "download_count": 12,
+      "download_count": 22,
       "created_at": "2026-12-08T19:30:38Z",
       "updated_at": "2026-12-08T19:30:39Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-pc-windows-msvc.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 11618582,
       "digest": "sha256:73edc6c3158eec006edb05894e990353bc1930998d92c76abfb0842c95b10e1b",
-      "download_count": 7,
+      "download_count": 23,
       "created_at": "2026-12-08T19:25:45Z",
       "updated_at": "2026-12-08T19:25:46Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11802219,
       "digest": "sha256:768936936263dbee7c6a43452f9fb0c3f34691bd95096209eadbf4ed49c2d780",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-08T19:26:27Z",
       "updated_at": "2026-12-08T19:26:28Z",
       "browser_download_url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-musl.tar.gz"
