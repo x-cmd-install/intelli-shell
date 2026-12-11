@@ -42,18 +42,18 @@ Total: **26,966** lines of code across **115** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 5 · **Commits**: 181
+- **Releases**: 38 · **Merged PRs**: 22 · **Open PRs**: 1 · **Closed issues**: 46 · **Open issues**: 5 · **Commits**: 181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 1 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-11 | 3 | 6 | 0 | 1 | 0 | 9 |
-| 90d | 2026-09-11 | 4 | 7 | 0 | 1 | 0 | 15 |
-| last180d | 2026-06-13 | 6 | 9 | 0 | 5 | 1 | 22 |
-| 360d | 2025-12-15 | 10 | 17 | 0 | 7 | 3 | 45 |
-| last720d | 2024-12-20 | 27 | 21 | 0 | 34 | 5 | 131 |
+| 30d | 2026-11-11 | 1 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-12 | 3 | 6 | 1 | 1 | 0 | 9 |
+| 90d | 2026-09-12 | 4 | 7 | 1 | 1 | 0 | 15 |
+| last180d | 2026-06-14 | 6 | 9 | 1 | 5 | 1 | 22 |
+| 360d | 2025-12-16 | 10 | 17 | 1 | 7 | 3 | 45 |
+| last720d | 2024-12-21 | 27 | 21 | 1 | 34 | 5 | 131 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for intelli-shell lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:37:58Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:18:59Z._
