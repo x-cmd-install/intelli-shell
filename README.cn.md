@@ -14,14 +14,14 @@ x install intelli-shell
 
 ## 代码洞察
 
-合计: **26,966** 行代码（覆盖前 5 种语言、共 **115** 个文件）。
+合计: **48,229** 行代码（覆盖前 5 种语言、共 **169** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 25,429 | 1,466 | 2,955 | 102 |
-| Sh | 535 | 125 | 107 | 3 |
-| Toml | 422 | 252 | 47 | 7 |
-| PowerShell | 328 | 79 | 58 | 2 |
+| Rust | 46,647 | 1,997 | 5,579 | 156 |
+| Sh | 514 | 125 | 107 | 3 |
+| Toml | 494 | 312 | 69 | 7 |
+| PowerShell | 322 | 79 | 58 | 2 |
 | Fish | 124 | 29 | 25 | 1 |
 
 ## 源代码
@@ -32,8 +32,8 @@ x install intelli-shell
 
 ## 发布
 
-- **最新版本**: `v3.5.0` (2026-12-08)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v4.0.0` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 8 个
 
 ## 流行度
@@ -42,31 +42,31 @@ x install intelli-shell
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 22 · **开放 PR**: 1 · **已关闭 issue**: 46 · **开放 issue**: 5 · **提交数**: 181
+- **发布数**: 39 · **已合并 PR**: 23 · **开放 PR**: 0 · **已关闭 issue**: 46 · **开放 issue**: 5 · **提交数**: 183
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 1 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 3 | 6 | 1 | 1 | 0 | 9 |
-| 90d | 2026-09-12 | 4 | 7 | 1 | 1 | 0 | 15 |
-| last180d | 2026-06-14 | 6 | 9 | 1 | 5 | 1 | 22 |
-| 360d | 2025-12-16 | 10 | 17 | 1 | 7 | 3 | 45 |
-| last720d | 2024-12-21 | 27 | 21 | 1 | 34 | 5 | 131 |
+| 30d | 2026-11-12 | 2 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 4 | 7 | 0 | 1 | 0 | 11 |
+| 90d | 2026-09-13 | 5 | 8 | 0 | 1 | 0 | 17 |
+| last180d | 2026-06-15 | 7 | 10 | 0 | 5 | 1 | 24 |
+| 360d | 2025-12-17 | 11 | 18 | 0 | 7 | 3 | 47 |
+| last720d | 2024-12-22 | 28 | 22 | 0 | 34 | 5 | 133 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [intelli-shell-aarch64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-apple-darwin.tar.gz) | 9.6 MiB | `native/darwin/arm64` |
-| [intelli-shell-aarch64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-pc-windows-msvc.zip) | 7.4 MiB | `native/win/arm64` |
-| [intelli-shell-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-unknown-linux-gnu.tar.gz) | 11.3 MiB | `native/linux/arm64/glibc` |
-| [intelli-shell-aarch64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-unknown-linux-musl.tar.gz) | 10.8 MiB | `native/linux/arm64/musl` |
-| [intelli-shell-x86_64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-apple-darwin.tar.gz) | 9.9 MiB | `native/darwin/x64` |
-| [intelli-shell-x86_64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-pc-windows-msvc.zip) | 7.9 MiB | `native/win/x64` |
-| [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 11.1 MiB | `native/linux/x64/glibc` |
-| [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 11.3 MiB | `native/linux/x64/musl` |
+| [intelli-shell-aarch64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-aarch64-apple-darwin.tar.gz) | 10.6 MiB | `native/darwin/arm64` |
+| [intelli-shell-aarch64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-aarch64-pc-windows-msvc.zip) | 8.5 MiB | `native/win/arm64` |
+| [intelli-shell-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-aarch64-unknown-linux-gnu.tar.gz) | 12.3 MiB | `native/linux/arm64/glibc` |
+| [intelli-shell-aarch64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-aarch64-unknown-linux-musl.tar.gz) | 11.9 MiB | `native/linux/arm64/musl` |
+| [intelli-shell-x86_64-apple-darwin.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-apple-darwin.tar.gz) | 10.9 MiB | `native/darwin/x64` |
+| [intelli-shell-x86_64-pc-windows-msvc.zip](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-pc-windows-msvc.zip) | 9.0 MiB | `native/win/x64` |
+| [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 12.2 MiB | `native/linux/x64/glibc` |
+| [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 12.3 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ intelli-shell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:19:01Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:43:04Z._
