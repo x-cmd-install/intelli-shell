@@ -38,7 +38,7 @@ x install intelli-shell
 
 ## 流行度
 
-- **Star**: 1,321 · **Fork**: 23 · **开放 issue**: 51 · **贡献者**: 8
+- **Star**: 1,324 · **Fork**: 23 · **开放 issue**: 51 · **贡献者**: 8
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install intelli-shell
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 2 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-25 | 4 | 5 | 0 | 1 | 0 | 8 |
-| 90d | 2026-09-25 | 5 | 8 | 0 | 1 | 0 | 17 |
-| last180d | 2026-06-27 | 5 | 10 | 0 | 4 | 1 | 19 |
-| 360d | 2025-12-29 | 11 | 18 | 0 | 7 | 3 | 47 |
-| last720d | 2025-01-03 | 28 | 22 | 0 | 34 | 5 | 133 |
+| 30d | 2026-11-27 | 2 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-28 | 4 | 4 | 0 | 1 | 0 | 8 |
+| 90d | 2026-09-28 | 5 | 8 | 0 | 1 | 0 | 17 |
+| last180d | 2026-06-30 | 5 | 10 | 0 | 4 | 1 | 19 |
+| 360d | 2026-01-01 | 11 | 18 | 0 | 7 | 3 | 47 |
+| last720d | 2025-01-06 | 28 | 22 | 0 | 34 | 5 | 133 |
 
 ## Release 资产
 
@@ -68,6 +68,16 @@ x install intelli-shell
 | [intelli-shell-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-unknown-linux-gnu.tar.gz) | 12.2 MiB | `native/linux/x64/glibc` |
 | [intelli-shell-x86_64-unknown-linux-musl.tar.gz](https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-unknown-linux-musl.tar.gz) | 12.3 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/intelli-shell) 上共有 **12** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `3.5.0` | ⚠️ outdated |
+| Homebrew | `4.0.0` | ✅ latest |
+| Nix unstable | `3.5.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 intelli-shell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `intelli-shell` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +87,4 @@ intelli-shell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:15:00Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:52:59Z._
